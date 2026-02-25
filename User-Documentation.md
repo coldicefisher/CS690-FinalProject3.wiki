@@ -20,9 +20,14 @@ This release focuses on core time tracking and reporting functionality.
 * Spectre.Console library installed
 
 
+# Setup
+
+If you have not downloaded and set up the application, please refer to the [Deployment Documentation](https://github.com/coldicefisher/CS690-FinalProject3/wiki/Deployment-Documentation)
+
+
 # How to Run the Application
 
-From the project directory:
+Navigate to the project directory. From the project directory, run:
 
 ```bash
 dotnet TaskManager.dll
@@ -33,7 +38,10 @@ The main menu will appear.
 # Main Menu
 
 ```bash
-==== Task Manager ====
+************************************************************
+Task Manager
+************************************************************
+
 1. Start Task
 2. View Daily Summary
 3. View Weekly Summary
@@ -42,9 +50,10 @@ The main menu will appear.
 
 Use the number keys to select an option.
 
+
 # Starting a Task
 
-## Step 1:
+## Step 1: Choose "Start Task"
 
 Select:
 
@@ -53,9 +62,7 @@ Select:
 1. Start Task
 ```
 
-## Step 2:
-
-Enter a task name.
+## Step 2: Enter a task name
 
 Example:
 
@@ -63,7 +70,7 @@ Example:
 Enter task name: Coding for fun
 ```
 
-## Step 3:
+## Step 3: Select/Enter Category
 
 Select an existing category or type a new category name.
 
