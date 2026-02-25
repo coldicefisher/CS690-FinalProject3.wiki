@@ -203,19 +203,27 @@ Cancels the task without saving it.
 
 # Daily Summary
 
-Select:
+Select "View Daily Summary":
 
 ```bash
 2. View Daily Summary
 ```
 
-The system displays a table of all tasks completed today:
+The system displays a table of all tasks completed today by decreasing elapsed time:
 
 ```bash
-Task Name       | Category     | Time Spent
-------------------------------------------------
-Coding          | Work         | 01:32:11
-Walking Dog     | Personal     | 00:18:42
+──────────────────────────────── Daily Summary - 2026-02-24 ─────────────────────────────────
+┌───────────────────────┬────────────┬──────────┐
+│ Task Name             │ Time Spent │ Category │
+├───────────────────────┼────────────┼──────────┤
+│ Coding is fun         │ 00:00:05   │ Work     │
+│ more refacotring      │ 00:00:04   │ College  │
+│ Architecture Planning │ 00:00:02   │ Work     │
+│ Doing hw              │ 00:00:02   │ College  │
+│ New Task works        │ 00:00:01   │ Personal │
+└───────────────────────┴────────────┴──────────┘
+
+Press any key to return...
 ```
 
 If no tasks exist, you will see the following message:
@@ -225,7 +233,7 @@ If no tasks exist, you will see the following message:
 
 # Weekly Summary
 
-Select:
+Select "View Weekly Summary":
 
 ```bash
 3. View Weekly Summary
@@ -236,25 +244,74 @@ Select:
 You will see a list of available weeks. These weeks have recorded data:
 
 ```bash
-Return
-2026-02-22 to 2026-02-28
-2026-02-15 to 2026-02-21
+************************************************************
+Task Manager
+************************************************************
+
+1. Start Task
+2. View Daily Summary
+3. View Weekly Summary
+4. Exit
+Select option: 3
+Select a week:                           
+                                         
+> Cancel                                 
+  2026-02-23 to 2026-03-01               
+  2026-02-16 to 2026-02-22               
+  2026-02-09 to 2026-02-15               
+  2026-02-02 to 2026-02-08               
+  2026-01-26 to 2026-02-01               
+  2026-01-19 to 2026-01-25               
+  2026-01-12 to 2026-01-18               
+  2026-01-05 to 2026-01-11               
+  2025-12-29 to 2026-01-04               
+                                         
 ```
 
-Select a week to continue or select "Return".
+Select a week to continue or select "Cancel" to exit to the main menu.
 
 
 ## Step 2: View 4-Week Aggregation
 
+Once you select a date range, you will be presented with two views.
+
+1. 4 week aggregation
+2. Weekly aggregation for the past 4 weeks
+
+
 ### Total Aggregation
 
-After selecting a week, the system displays:
+The 4 week aggregation looks like so:
 
 ```bash
-TOTAL AGGREGATES (2026-02-01 to 2026-02-28)
+──────────────────────── TOTAL AGGREGATES (2026-02-02 to 2026-03-01) ────────────────────────
+┌──────────┬────────────┐
+│ Category │ Time Spent │
+├──────────┼────────────┤
+│ Work     │ 04:30:08   │
+│ Study    │ 01:30:00   │
+│ College  │ 00:00:14   │
+│ Personal │ 00:00:01   │
+└──────────┴────────────┘
+
+┌───────────────────────┬────────────┐
+│ Task                  │ Time Spent │
+├───────────────────────┼────────────┤
+│ Side Project          │ 03:00:00   │
+│ Weekly Planning       │ 01:30:00   │
+│ Client Meeting        │ 01:30:00   │
+│ Making Video          │ 00:00:07   │
+│ Coding is fun         │ 00:00:05   │
+│ more refacotring      │ 00:00:04   │
+│ Architecture Planning │ 00:00:02   │
+│ Doing hw              │ 00:00:02   │
+│ New Task works        │ 00:00:01   │
+└───────────────────────┴────────────┘
+
 ```
 
 This shows combined totals across 4 weeks ending at the selected week.
+
 
 ### Weekly Aggregation
 
@@ -266,23 +323,46 @@ Each of the 4 weeks is displayed individually with:
 Example:
 
 ```bash
-Week 2026-02-22 to 2026-02-28
+───────────────────────────────────── WEEKLY BREAKDOWN ──────────────────────────────────────
+
+Week 2026-02-23 to 2026-03-01
+┌──────────┬────────────┐
+│ Category │ Time Spent │
+├──────────┼────────────┤
+│ College  │ 00:00:14   │
+│ Work     │ 00:00:08   │
+│ Personal │ 00:00:01   │
+└──────────┴────────────┘
+
+┌───────────────────────┬────────────┐
+│ Task                  │ Time Spent │
+├───────────────────────┼────────────┤
+│ Making Video          │ 00:00:07   │
+│ Coding is fun         │ 00:00:05   │
+│ more refacotring      │ 00:00:04   │
+│ Architecture Planning │ 00:00:02   │
+│ Doing hw              │ 00:00:02   │
+│ New Task works        │ 00:00:01   │
+└───────────────────────┴────────────┘
+
 ```
 
 ## Deleting an Entry
 
-At the bottom of the Weekly Summary screen:
+At the bottom of the Weekly Summary screen, you will have two options:
 
-```bash
-Delete Entry
-Return
-```
+1. Delete Entry
+2. Return
+
 
 ## Delete Process
 
 ### Step 1: Select a Day
 
-Only days with data are shown:
+NOTE: Only days with data are shown.
+
+
+You may select a day or select "Cancel" to exit to the week selection.
 
 ```bash
 Select a day:
@@ -293,7 +373,7 @@ Cancel
 
 ### Step 2: Select Entry
 
-Entries for that day are displayed:
+Entries for that day are displayed. You may select a day or select "Cancel" to return to the week selection:
 
 ```bash
 Cancel
@@ -301,7 +381,7 @@ Cancel
 14 | 13:10 | Walking Dog | 00:18:10
 ```
 
-### Step 3: Confirm Deletion
+### Step 3: Deletion
 
 Once selected, the entry is removed from storage.
 
