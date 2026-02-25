@@ -46,6 +46,57 @@ The repository is protected so you cannot directly commit to the main branch. Pl
 * Commit/push your branch
 * Create a pull request
 
+## Testing
+
+Navigate to the solution directory. 
+
+Use the following command to run tests:
+
+```bash
+dotnet test
+```
+
+You may also run tests in the *TaskManager.Tests* directory.
+
+Use the following command to run tests with test coverage information:
+
+```bash
+cd TaskManager.Tests
+dotnet test /p:CollectCoverage=true /p:CoverletOutputFormat=cobertura
+```
+
+You should see an output similar to:
+
+```bash
+Restore complete (0.4s)
+  TaskManager succeeded (0.1s) → /home/jamey/Documents/Ball State/Software Engineering/final_project/project3/CS690-FinalProject3/TaskManager/bin/Debug/net9.0/TaskManager.dll
+  TaskManager.Tests succeeded (0.1s) → bin/Debug/net9.0/TaskManager.Tests.dll
+[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.4)
+[xUnit.net 00:00:00.04]   Discovering: TaskManager.Tests
+[xUnit.net 00:00:00.06]   Discovered:  TaskManager.Tests
+[xUnit.net 00:00:00.06]   Starting:    TaskManager.Tests
+[xUnit.net 00:00:00.15]   Finished:    TaskManager.Tests
+  TaskManager.Tests                                                                       GenerateCoverageResult (0.8s)
+
++-------------+--------+--------+--------+
+| Module      | Line   | Branch | Method |
++-------------+--------+--------+--------+
+| TaskManager | 37.19% | 30.18% | 70%    |
++-------------+--------+--------+--------+
+
++---------+--------+--------+--------+
+|         | Line   | Branch | Method |
++---------+--------+--------+--------+
+| Total   | 37.19% | 30.18% | 70%    |
++---------+--------+--------+--------+
+| Average | 37.19% | 30.18% | 70%    |
++---------+--------+--------+--------+
+  TaskManager.Tests test succeeded (0.8s)
+
+Test summary: total: 25, failed: 0, succeeded: 25, skipped: 0, duration: 0.6s
+Build succeeded in 1.9s
+```
+
 ## Making a release
 
 Inside the solution (cloned root) directory:
