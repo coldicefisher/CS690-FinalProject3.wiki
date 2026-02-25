@@ -171,7 +171,7 @@ The task will begin immediately once you have chosen a category or entered a new
 
 # Working Screen
 
-Once you have selected a category, the task will begin running immediately. While a task is active, the system displays:
+Once you have selected a category, the task will begin running immediately. While a task is active, the system displays the task name, the state of the task, the elapsed time since the task status was last changed, and actions for the task.
 
 ```bash
 Task: Coding
