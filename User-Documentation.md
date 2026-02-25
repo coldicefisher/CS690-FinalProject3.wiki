@@ -62,39 +62,116 @@ Select:
 1. Start Task
 ```
 
-## Step 2: Enter a task name
+## Step 2: Select a task/Enter a task name
 
-Example:
+You will be presented with the following screen:
 
 ```bash
-Enter task name: Coding for fun
+Create/Select a task                     
+                                         
+> ➕ Create New Task                     
+  Architecture Planning                  
+  Client Meeting                         
+  Coding Feature A                       
+  Deep Work                              
+  Design Review                          
+  Doing hw                               
+  Long Run                               
+  Making Video                           
+  Meal Prep                            
+```
+
+You may create a new task or select an existing task. The existing task names will be displayed in alphabetical order.
+
+
+### Step 2.1: Create a New Task
+
+When you select "Create New Task", you will then be prompted to enter a task name:
+
+```bash
+************************************************************
+Task Manager
+************************************************************
+
+1. Start Task
+2. View Daily Summary
+3. View Weekly Summary
+4. Exit
+Select option: 1
+
+--------------------
+
+Enter task name: Coding is fun
+```
+
+Press "Enter" when done.
+
+
+### Step 2.2: Select Existing Task
+
+You may select an existing task by navigating with the arrow keys and pressing "Enter"
+
+```bash
+************************************************************
+Task Manager
+************************************************************
+
+1. Start Task
+2. View Daily Summary
+3. View Weekly Summary
+4. Exit
+Select option: 1
+
+--------------------
+Create/Select a task                     
+                                         
+  ➕ Create New Task                     
+  Architecture Planning                  
+> Client Meeting                         
+  Coding Feature A                       
+  Coding is fun                          
+  Deep Work                              
+  Design Review                          
+  Doing hw                               
+  Long Run                               
+  Making Video                           
+                   
 ```
 
 ## Step 3: Select/Enter Category
 
-Select an existing category or type a new category name.
-
-Example:
+You will be prompted to type a new category or enter the number corresponding to an existing category.
 
 ```bash
+************************************************************
+Task Manager
+************************************************************
+
+1. Start Task
+2. View Daily Summary
+3. View Weekly Summary
+4. Exit
+Select option: 1
+
+--------------------
+
+Select Category:
 1. Work
 2. Personal
 3. Study
-Category: 1
+4. College
+
+--------------------
+Please enter a number corresponding to the category, or type a new category name to create it.
+Category: 
 ```
 
-OR type alphanumeric characters to create a new category:
-
-```bash
-Category: Fitness
-```
-
-The task will begin immediately once you have chosen a category.
+The task will begin immediately once you have chosen a category or entered a new category name.
 
 
 # Working Screen
 
-While a task is active, the system displays:
+Once you have selected a category, the task will begin running immediately. While a task is active, the system displays:
 
 ```bash
 Task: Coding
