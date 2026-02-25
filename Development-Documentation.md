@@ -69,7 +69,7 @@ You should see an output similar to:
 
 ```bash
 Restore complete (0.4s)
-  TaskManager succeeded (0.1s) → /home/jamey/Documents/Ball State/Software Engineering/final_project/project3/CS690-FinalProject3/TaskManager/bin/Debug/net9.0/TaskManager.dll
+  TaskManager succeeded (0.1s) → /home/******/Documents/Ball State/Software Engineering/final_project/project3/CS690-FinalProject3/TaskManager/bin/Debug/net9.0/TaskManager.dll
   TaskManager.Tests succeeded (0.1s) → bin/Debug/net9.0/TaskManager.Tests.dll
 [xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 9.0.4)
 [xUnit.net 00:00:00.04]   Discovering: TaskManager.Tests
